@@ -1,0 +1,19 @@
+{
+  "name": "course-finder",
+  "version": "1.0.0",
+  "description": "Course Finder API with Google Sheets integration",
+  "type": "module",
+  "main": "course-finder-lib.js",
+  "scripts": {
+    "start": "node course-finder-test.js",
+    "test": "node course-finder-test.js"
+  },
+  "keywords": [
+    "course-finder",
+    "google-sheets"
+  ],
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
